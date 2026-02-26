@@ -8,6 +8,25 @@ Built as a practical defensive security project to understand email-based threat
 
 ---
 
+## Demo
+
+### Terminal output — phishing email detected as CRITICAL
+![Terminal output showing CRITICAL risk score on a phishing email](docs/screenshots/terminal_output.png)
+
+### PDF Report — cover page with risk badge
+![PDF report cover page with metadata and CRITICAL risk badge](docs/screenshots/pdf_cover.png)
+
+### PDF Report — URL analysis
+![PDF report URL analysis section flagging shorteners and IP-based URLs](docs/screenshots/pdf_urls.png)
+
+### PDF Report — suspicious indicators
+![PDF report indicators table with weighted scores](docs/screenshots/pdf_indicators.png)
+
+### PDF Report — recommendations
+![PDF report recommendations section with footer](docs/screenshots/pdf_recommendations.png)
+
+---
+
 ## Why this matters
 
 Phishing is responsible for over **90% of data breaches**. Most phishing emails can be

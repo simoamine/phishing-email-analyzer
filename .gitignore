@@ -34,6 +34,5 @@ report_*.json
 .DS_Store
 Thumbs.db
 
-# Screenshots (add manually after generating)
-docs/screenshots/*.png
-!docs/screenshots/.gitkeep
+# Screenshots — tracked intentionally
+!docs/screenshots/*.png
